@@ -150,7 +150,7 @@ class MainActivity : Activity() {
         homeHint = TextView(this).apply {
             text = "Uygulama eklemek için çekmecede\nbir uygulamaya uzun bas"
             textSize = 14f; typeface = font; setTextColor(0xCCFFFFFF.toInt()); gravity = Gravity.CENTER
-            setShadowLayer(4f, 0f, 1f, 0x99000000)
+            setShadowLayer(4f, 0f, 1f, 0x66000000)
         }
         h.addView(homeHint, FrameLayout.LayoutParams(-2, -2, Gravity.CENTER))
 
