@@ -369,7 +369,8 @@ class MainActivity : Activity() {
             v.addView(TextView(this@MainActivity).apply {
                 text = a.label; typeface = font; textSize = 12f; maxLines = 1
                 if (onHome) {
-                    setTextColor(Color.WHITE); setShadowLayer(4f, 0f, 1f, 0x99000000)
+                    setTextColor(Color.WHITE); setShadowLayer(4f, 0f, 1f, 0x66000000))
+                
                 } else {
                     setTextColor(if (isDark()) Color.WHITE else 0xFF202124.toInt())
                 }
